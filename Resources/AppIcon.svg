@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 576" width="576" height="576">
+  <title>DocStudy</title>
+  <rect width="576" height="576" rx="128" fill="#2B2B2B"/>
+  <g fill="#E4E5D8">
+    <!-- Mortarboard -->
+    <polygon points="288,104 512,200 288,296 64,200"/>
+    <polygon points="160,252 288,307 416,252 416,360 288,416 160,360"/>
+    <!-- Tassel -->
+    <rect x="472" y="200" width="20" height="150"/>
+    <rect x="460" y="350" width="44" height="64" rx="8"/>
+  </g>
+  <!-- Calendar line -->
+  <rect x="128" y="456" width="320" height="24" rx="12" fill="#9FB59A"/>
+</svg>
